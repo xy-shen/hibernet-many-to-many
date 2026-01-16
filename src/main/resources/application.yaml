@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: hibernate-many-to-many
+  datasource:
+    url: jdbc:h2:mem:testdb
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
